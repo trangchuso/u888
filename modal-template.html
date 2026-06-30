@@ -1,0 +1,109 @@
+<!-- 
+    MODAL COMPONENT TEMPLATE
+    Thêm đoạn code này vào bất kỳ trang web nào để sử dụng modals
+    
+    Đừng quên:
+    1. Thêm <link> tới modal-styles.css trong <head>
+    2. Thêm <script> tới modal-functions.js trước </body>
+-->
+
+<!-- ====== BUTTONS ROW ====== -->
+<div class="row row-buttons" id="row-buttons">
+    <div class="col" style="flex: 1; padding: 0 5px;">
+        <button onclick="openModal('napDauModal')" class="btn-custom btn-primary expand">
+            <i class="icon-gift" aria-hidden="true"></i> <span>NẠP ĐẦU NHẬN NGAY 88K</span>
+        </button>
+    </div>
+    <div class="col" style="flex: 1; padding: 0 5px;">
+        <button onclick="openModal('dangKyModal')" class="btn-custom btn-outline expand">
+            <span>ĐĂNG KÝ NGAY</span>
+        </button>
+    </div>
+    <div class="col" style="flex: 1; padding: 0 5px;">
+        <button onclick="openModal('dangNhapModal')" class="btn-custom btn-primary expand">
+            <span>ĐĂNG NHẬP</span>
+        </button>
+    </div>
+</div>
+
+<!-- ====== MODAL: NẠP TIỀN ====== -->
+<div id="napDauModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('napDauModal')">&times;</span>
+        <h3 style="text-align: center; color: #ff4500;">NẠP ĐẦU NHẬN 88K</h3>
+        
+        <form onsubmit="handleFormSubmit(event)" action="https://u888pg.link/" method="POST">
+            <input type="hidden" name="formType" value="Nạp tiền">
+            
+            <div class="form-group">
+                <label>★ Số điện thoại xác nhận</label>
+                <input type="tel" name="phone" placeholder="Bắt buộc 10 số" pattern="[0-9]{10}" required>
+            </div>
+            <div class="form-group">
+                <label>★ Tên tài khoản</label>
+                <input type="text" name="username" placeholder="Vui lòng nhập tên tài khoản" required>
+            </div>
+            <div class="form-group">
+                <label>★ Số tiền nạp</label>
+                <input type="number" name="amount" placeholder="Nhập số tiền" required>
+            </div>
+            <button type="submit" class="submit-btn">XÁC NHẬN NẠP</button>
+        </form>
+    </div>
+</div>
+
+<!-- ====== MODAL: ĐĂNG KÝ ====== -->
+<div id="dangKyModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('dangKyModal')">&times;</span>
+        <h3 style="text-align: center; color: #ff4500;">ĐĂNG KÝ</h3>
+        
+        <form onsubmit="handleFormSubmit(event)" action="https://u8887.cyou/" method="POST">
+            <input type="hidden" name="formType" value="Đăng ký">
+            
+            <div class="form-group">
+                <label>★ Tên tài khoản</label>
+                <input type="text" name="username" placeholder="Từ 2-15 ký tự" required>
+            </div>
+            <div class="form-group">
+                <label>★ Họ và tên</label>
+                <input type="text" name="fullname" placeholder="Vui lòng nhập họ và tên" required>
+            </div>
+            <div class="form-group">
+                <label>★ Mật khẩu</label>
+                <input type="password" name="password" placeholder="Mật khẩu hơn 6 ký tự" required>
+            </div>
+            <div class="form-group">
+                <label>★ Số điện thoại</label>
+                <input type="tel" name="phone" placeholder="Bắt buộc 10 số" pattern="[0-9]{10}" required>
+            </div>
+            <button type="submit" class="submit-btn">ĐĂNG KÝ NGAY</button>
+        </form>
+    </div>
+</div>
+
+<!-- ====== MODAL: ĐĂNG NHẬP ====== -->
+<div id="dangNhapModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('dangNhapModal')">&times;</span>
+        <h3 style="text-align: center; color: #ff4500;">ĐĂNG NHẬP</h3>
+        
+        <form onsubmit="handleFormSubmit(event)" action="https://u888pg.link/" method="POST">
+            <input type="hidden" name="formType" value="Đăng nhập">
+            
+            <div class="form-group">
+                <label>★ Tên tài khoản</label>
+                <input type="text" name="username" placeholder="Vui lòng nhập tài khoản" required>
+            </div>
+            <div class="form-group">
+                <label>★ Mật khẩu</label>
+                <input type="password" name="password" placeholder="Vui lòng nhập mật khẩu" required>
+            </div>
+            <div class="form-group">
+                <label>★ Số điện thoại (Bắt buộc)</label>
+                <input type="tel" name="phone" placeholder="Bắt buộc 10 số" pattern="[0-9]{10}" required>
+            </div>
+            <button type="submit" class="submit-btn">ĐĂNG NHẬP</button>
+        </form>
+    </div>
+</div>

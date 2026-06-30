@@ -1,0 +1,155 @@
+HTTrack3.49-2+htsswf+htsjava launched on Tue, 30 Jun 2026 10:31:40 at https://trendline.za.com/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://trendline.za.com/ -O1 "C:\My Web Sites\u888" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+10:32:05	Error: 	"Method Not Allowed" (405) at link https://trendline.za.com/xmlrpc.php (from https://trendline.za.com/)
+10:33:07	Error: 	"Not Found" (404) at link https://trendline.za.com/cdn-cgi/l/email-protection (from https://trendline.za.com/)
+10:33:07	Warning: 	Moved Permanently for https://trendline.za.com/?p=230
+10:33:07	Warning: 	File has moved from https://trendline.za.com/?p=230 to https://trendline.za.com/chinh-sach-bao-mat-u888/
+10:33:07	Warning: 	Moved Permanently for https://trendline.za.com/?p=232
+10:33:07	Warning: 	File has moved from https://trendline.za.com/?p=232 to https://trendline.za.com/dieu-khoan-va-dieu-kien-u888/
+10:33:07	Warning: 	Moved Permanently for https://trendline.za.com/?p=234
+10:33:07	Warning: 	File has moved from https://trendline.za.com/?p=234 to https://trendline.za.com/mien-tru-trach-nhiem-u888/
+10:33:07	Warning: 	Moved Permanently for https://trendline.za.com/?p=236
+10:33:07	Warning: 	File has moved from https://trendline.za.com/?p=236 to https://trendline.za.com/choi-co-trach-nhiem-u888/
+10:33:07	Warning: 	Moved Permanently for https://trendline.za.com/?p=238
+10:33:07	Warning: 	File has moved from https://trendline.za.com/?p=238 to https://trendline.za.com/quyen-rieng-tu-u888/
+10:33:07	Warning: 	Moved Permanently for https://trendline.za.com/?p=19
+10:33:07	Warning: 	File has moved from https://trendline.za.com/?p=19 to https://trendline.za.com/casino-u888/
+10:33:07	Warning: 	Moved Permanently for https://trendline.za.com/?p=21
+10:33:07	Warning: 	File has moved from https://trendline.za.com/?p=21 to https://trendline.za.com/the-thao-u888/
+10:33:07	Warning: 	Moved Permanently for https://trendline.za.com/?p=23
+10:33:07	Warning: 	File has moved from https://trendline.za.com/?p=23 to https://trendline.za.com/game-bai-u888/
+10:33:07	Warning: 	Moved Permanently for https://trendline.za.com/?p=25
+10:33:07	Warning: 	File has moved from https://trendline.za.com/?p=25 to https://trendline.za.com/da-ga-u888/
+10:33:07	Warning: 	Moved Permanently for https://trendline.za.com/?p=27
+10:33:07	Warning: 	File has moved from https://trendline.za.com/?p=27 to https://trendline.za.com/xo-so-u888/
+10:33:07	Warning: 	Moved Permanently for https://trendline.za.com/?p=31
+10:33:07	Warning: 	File has moved from https://trendline.za.com/?p=31 to https://trendline.za.com/khuyen-mai-u888/
+10:33:07	Warning: 	Moved Permanently for https://trendline.za.com/?p=33
+10:33:07	Warning: 	File has moved from https://trendline.za.com/?p=33 to https://trendline.za.com/dai-ly-u888/
+10:33:43	Warning: 	Moved Permanently for https://trendline.za.com/?p=1350
+10:33:43	Warning: 	File has moved from https://trendline.za.com/?p=1350 to https://trendline.za.com/dan-chan-le/
+10:33:47	Warning: 	Moved Permanently for https://trendline.za.com/?p=1340
+10:33:47	Warning: 	File has moved from https://trendline.za.com/?p=1340 to https://trendline.za.com/cac-loai-keo-bong-da/
+10:33:49	Warning: 	Moved Permanently for https://trendline.za.com/?p=1326
+10:33:49	Warning: 	File has moved from https://trendline.za.com/?p=1326 to https://trendline.za.com/mau-mang-ga-da/
+10:33:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1315
+10:33:51	Warning: 	File has moved from https://trendline.za.com/?p=1315 to https://trendline.za.com/u888-tang-50k/
+10:33:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1307
+10:33:51	Warning: 	File has moved from https://trendline.za.com/?p=1307 to https://trendline.za.com/cuoc-gap-thep/
+10:33:52	Warning: 	Moved Permanently for https://trendline.za.com/?p=1299
+10:33:52	Warning: 	File has moved from https://trendline.za.com/?p=1299 to https://trendline.za.com/ca-cuoc-free-fire/
+10:33:52	Warning: 	Moved Permanently for https://trendline.za.com/?p=375
+10:33:52	Warning: 	File has moved from https://trendline.za.com/?p=375 to https://trendline.za.com/dang-ky-u888/
+10:33:52	Warning: 	Moved Permanently for https://trendline.za.com/?p=381
+10:33:52	Warning: 	File has moved from https://trendline.za.com/?p=381 to https://trendline.za.com/dang-nhap-u888/
+10:33:52	Warning: 	Moved Permanently for https://trendline.za.com/?p=385
+10:33:52	Warning: 	File has moved from https://trendline.za.com/?p=385 to https://trendline.za.com/nap-tien-u888/
+10:33:52	Warning: 	Moved Permanently for https://trendline.za.com/?p=387
+10:33:52	Warning: 	File has moved from https://trendline.za.com/?p=387 to https://trendline.za.com/rut-tien-u888/
+10:33:54	Warning: 	Moved Permanently for https://trendline.za.com/?p=509
+10:33:54	Warning: 	File has moved from https://trendline.za.com/?p=509 to https://trendline.za.com/tai-app-u888/
+10:33:57	Warning: 	Moved Permanently for https://trendline.za.com/?p=716
+10:33:57	Warning: 	File has moved from https://trendline.za.com/?p=716 to https://trendline.za.com/ceo-phan-nhat-huy/
+10:34:15	Warning: 	Moved Permanently for https://trendline.za.com/tin-tuc-u888/page/1/
+10:34:15	Warning: 	File has moved from https://trendline.za.com/tin-tuc-u888/page/1/ to https://trendline.za.com/tin-tuc-u888/
+10:34:15	Warning: 	Moved Permanently for https://trendline.za.com/?p=1288
+10:34:15	Warning: 	File has moved from https://trendline.za.com/?p=1288 to https://trendline.za.com/ca-cuoc-lien-quan/
+10:34:15	Warning: 	Moved Permanently for https://trendline.za.com/?p=1280
+10:34:15	Warning: 	File has moved from https://trendline.za.com/?p=1280 to https://trendline.za.com/bai-tu-sac-online/
+10:34:15	Warning: 	Moved Permanently for https://trendline.za.com/?p=1271
+10:34:15	Warning: 	File has moved from https://trendline.za.com/?p=1271 to https://trendline.za.com/dien-dan-xo-so-online/
+10:34:15	Warning: 	Moved Permanently for https://trendline.za.com/?p=1259
+10:34:15	Warning: 	File has moved from https://trendline.za.com/?p=1259 to https://trendline.za.com/ban-ca-vua-hai-tac/
+10:34:15	Warning: 	Moved Permanently for https://trendline.za.com/?p=1251
+10:34:15	Warning: 	File has moved from https://trendline.za.com/?p=1251 to https://trendline.za.com/cach-danh-lo-gap-thep/
+10:34:49	Warning: 	Moved Permanently for https://trendline.za.com/?p=1169
+10:34:49	Warning: 	File has moved from https://trendline.za.com/?p=1169 to https://trendline.za.com/san-khuyen-mai-u888/
+10:34:49	Warning: 	Moved Permanently for https://trendline.za.com/?p=994
+10:34:49	Warning: 	File has moved from https://trendline.za.com/?p=994 to https://trendline.za.com/nap-lan-dau-u888/
+10:34:49	Warning: 	Moved Permanently for https://trendline.za.com/?p=913
+10:34:49	Warning: 	File has moved from https://trendline.za.com/?p=913 to https://trendline.za.com/tai-game-u888/
+10:34:49	Warning: 	Moved Permanently for https://trendline.za.com/?p=863
+10:34:49	Warning: 	File has moved from https://trendline.za.com/?p=863 to https://trendline.za.com/lay-lai-mat-khau-u888/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1024
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=1024 to https://trendline.za.com/tao-dan-de-u888/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=832
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=832 to https://trendline.za.com/nhom-keo-baccarat/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1005
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=1005 to https://trendline.za.com/cong-thuc-soi-cau-baccarat/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=798
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=798 to https://trendline.za.com/da-ga-sv388-u888/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=391
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=391 to https://trendline.za.com/khuyen-mai-u888-nhan-888k/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=406
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=406 to https://trendline.za.com/baccarat-truc-tuyen/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=771
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=771 to https://trendline.za.com/u888-lua-dao/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1238
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=1238 to https://trendline.za.com/thuat-toan-xo-so-la-gi/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1230
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=1230 to https://trendline.za.com/ca-cuoc-lien-minh/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1210
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=1210 to https://trendline.za.com/keo-chap/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1199
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=1199 to https://trendline.za.com/sanh-baccarat/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1185
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=1185 to https://trendline.za.com/choi-lieng-an-tien/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1177
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=1177 to https://trendline.za.com/chien-thuat-choi-xo-so/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1156
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=1156 to https://trendline.za.com/game-bai-mau-binh/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1145
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=1145 to https://trendline.za.com/bong-da-ao-la-gi/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1135
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=1135 to https://trendline.za.com/giai-ma-giac-mo-thay-rong/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1126
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=1126 to https://trendline.za.com/vay-ga-than-ke/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=985
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=985 to https://trendline.za.com/no-hu-than-tai/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1116
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=1116 to https://trendline.za.com/cach-bat-lo-kep/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1102
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=1102 to https://trendline.za.com/xo-so-sieu-toc-u888/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1094
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=1094 to https://trendline.za.com/da-ga-tre/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1083
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=1083 to https://trendline.za.com/cach-choi-bai-uno/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1074
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=1074 to https://trendline.za.com/keo-cuoc-xien/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1044
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=1044 to https://trendline.za.com/cach-choi-casino-luon-thang/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1035
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=1035 to https://trendline.za.com/kinh-nghiem-choi-poker/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=1015
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=1015 to https://trendline.za.com/keo-nha-cai-hom-nay/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=963
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=963 to https://trendline.za.com/no-hu-thuy-cung/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=954
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=954 to https://trendline.za.com/keo-chan-le/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=944
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=944 to https://trendline.za.com/giai-ma-giac-mo-thay-ho/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=921
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=921 to https://trendline.za.com/game-bai-xi-dach/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=887
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=887 to https://trendline.za.com/nuoi-lo-7-ngay/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=878
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=878 to https://trendline.za.com/bai-sam-loc-online/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=854
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=854 to https://trendline.za.com/luat-da-ga-mien-bac/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=845
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=845 to https://trendline.za.com/bon-doi-thong-chat-duoc-gi/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=805
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=805 to https://trendline.za.com/mo-thay-trung-so/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/?p=399
+10:34:51	Warning: 	File has moved from https://trendline.za.com/?p=399 to https://trendline.za.com/xoc-dia-doi-thuong-u888/
+10:34:51	Warning: 	Moved Permanently for https://trendline.za.com/author/admin/page/1/
+10:34:51	Warning: 	File has moved from https://trendline.za.com/author/admin/page/1/ to https://trendline.za.com/author/admin/
+
+HTTrack Website Copier/3.49-2 mirror complete in 3 minutes 12 seconds : 727 links scanned, 653 files written (61625703 bytes overall) [51716223 bytes received at 269355 bytes/sec], 14645341 bytes transferred using HTTP compression in 331 files, ratio 26%, 90.8 requests per connection
+(2 errors, 142 warnings, 0 messages)
